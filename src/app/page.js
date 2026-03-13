@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect } from 'react';
 
-// Pastikan ejaannya benar: GameBoard
+
 import GameBoard from './components/GameBoard'; 
 import ScoreBoard from './components/ScoreBoard';
 
@@ -78,7 +78,7 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-gradient-to-br from-purple-700 to-indigo-900 flex flex-col items-center justify-center p-6">
       <h1 className="text-4xl font-bold text-white mb-8">Memory Card Game</h1>
-      {/* matchedCount dibagi 2 karena matchedCards berisi ID individu, bukan ID pasangan */}
+      {}
       <ScoreBoard 
         moves={moves} 
         matchedCount={matchedCards.length / 2} 
